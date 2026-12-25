@@ -1,0 +1,13 @@
+{
+  "python": "3.14.3",
+  "scikit_learn": "1.10.0",
+  "cv_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "train_cap": 5000,
+  "minutes": 24.9
+}

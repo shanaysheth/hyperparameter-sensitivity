@@ -1,0 +1,6 @@
+dataset,rows_after_dedup,features,classes,largest_class_share,train_rows_used,test_rows
+abalone,4177,8,2,0.502,3341,836
+credit_default,29965,23,2,0.779,5000,5993
+diabetes,229474,21,2,0.847,5000,45895
+mushroom,8124,22,2,0.518,5000,1625
+student_dropout,4424,34,3,0.499,3539,885
